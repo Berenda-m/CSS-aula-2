@@ -1,0 +1,102 @@
+/* Reset e base */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #274c86;
+    background-color: #e9eff5;
+  }
+  header {
+    background-color: #528c96; /* sua cor primária */
+    color: rgb(248, 240, 240);
+    text-align: center;
+    padding: 20px 10px;
+    color: rgb(79, 42, 165);
+  }
+  header h1 {
+    font-size: 2.2rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+  }
+  header p{
+    color: rgb(209, 170, 41);
+    text-align: center;
+    font-size: 1.2rem;
+    font-weight: 600;
+  }
+  nav {
+    background-color: #2c477e;
+    padding: 8px 16px;
+    text-align: center;
+  }
+  nav a {
+    color: rgb(197, 181, 181);
+    text-decoration: none;
+    padding: 4px 8px;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: background .2s;
+  }
+  nav a:hover {
+    background: rgba(56, 22, 22, 0.15);
+  }
+  nav {
+    background-color: #5dbad1;
+    padding: 8px 16px;
+  }
+  nav a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-weight: 600;
+    transition: background .2s;
+  }
+  nav a:hover {
+    background: rgba(255,255,255,.15);
+  }
+  main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 20px;
+  }
+  section { margin-bottom: 32px; }
+  h2 {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #2563eb;
+    border-left: 4px solid #2563eb;
+    padding-left: 16px;
+    margin-bottom: 12px;
+  }
+  p { color: #475569; margin-bottom: 12px; }
+
+
+  ul { list-style: none; padding: 0; }
+  ul li {
+    padding: 8px 0 8px 20px;
+    border-bottom: 1px solid #e2e8f0;
+    position: relative;
+    color: #475569;
+  }
+ul li::before {
+  content: "›";
+  color: #0940b6;
+  position: absolute;
+  left: 0;
+  font-weight: 700;
+
+}
+footer {
+    background-color: #1e293b;
+    color: rgba(255, 255, 255, .7);
+    text-align: center;
+    padding: 28px 20px;
+    font-size: .9rem;
+    margin-top: 40px;
+  }
